@@ -3,6 +3,9 @@
 A timed coding assessment platform MVP where candidates solve a programming challenge within an authoritative **15-minute** server-enforced window while client-side proctoring telemetry (tab switches, clipboard paste sizes, and real webcam JPEG snapshots every 30 seconds) is queued, deduplicated, and audited by reviewers.
 
 ---
+# Walk Through Artifact
+
+[Google Drive – View Artifact](https://drive.google.com/file/d/1jIe_TxjEQP6r4da__t79BP4uaVCepQwO/view?usp=sharing)
 
 ## Features
 
