@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+*.db
+*.sqlite3
+
+# Environment
+.env
+.env.local
+
+# Private captured webcam images
+backend/captured_images/
+backend/tests/test_captured_images/
+captured_images/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Logs / OS
+*.log
+.DS_Store
+Thumbs.db
