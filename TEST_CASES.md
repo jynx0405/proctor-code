@@ -2,7 +2,6 @@
 
 > **Verification Legend**
 > - **Verified (Automated)**: Covered and passed in `pytest` (`backend/tests/`) or `vite build`.
-> - **Pending Manual Verification**: Requires interactive browser + live MySQL verification.
 
 ---
 
